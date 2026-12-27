@@ -100,8 +100,9 @@ if ($mariaDB == true) {
     $name = getenv('MAGENTATRETUNG_DB_NAME') ?: '';     // To be configured...
     $user = getenv('MAGENTATRETUNG_DB_USER') ?: '';     // To be configured...
     $pass = getenv('MAGENTATRETUNG_DB_PASSWORD') ?: ''; // To be configured...
+    $encrypt = getenv('ENCRYPT_EIER') ?: 'true';
 
-    $dsn = "sqlsrv:Server={$host},{$port};Database={$name};Encrypt=true;TrustServerCertificate=false";
+    $dsn = "sqlsrv:Server={$host},{$port};Database={$name};Encrypt={$encrypt};TrustServerCertificate=false";
 
     $options = [
         PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
