@@ -10,7 +10,8 @@ require_once __DIR__ . "/../functions/setenv.php";
 if (is_file(__DIR__ . "/setup.php")) {
     header("Location: setup.php");
     exit;
-} elseif ($_GET['setup'] === "finished") {
-    unlink(__DIR__ . "/setup.php");
 }
+
+// I think we might need the database
+require __DIR__ . "/../dpo/database.php";
 ?>
