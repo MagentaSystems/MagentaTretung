@@ -2,11 +2,11 @@
   "version": 4,
   "targets": {
     "net10.0": {
-      "Avalonia/12.2.1": {
+      "Avalonia/12.2.2": {
         "type": "package",
         "dependencies": {
           "Avalonia.BuildServices": "12.0.0",
-          "Avalonia.Remote.Protocol": "12.2.1",
+          "Avalonia.Remote.Protocol": "12.2.2",
           "MicroCom.Runtime": "0.11.7"
         },
         "compile": {
@@ -107,15 +107,15 @@
           "buildTransitive/Avalonia.BuildServices.targets": {}
         }
       },
-      "Avalonia.Desktop/12.2.1": {
+      "Avalonia.Desktop/12.2.2": {
         "type": "package",
         "dependencies": {
-          "Avalonia": "12.2.1",
-          "Avalonia.HarfBuzz": "12.2.1",
-          "Avalonia.Native": "12.2.1",
-          "Avalonia.Skia": "12.2.1",
-          "Avalonia.Win32": "12.2.1",
-          "Avalonia.X11": "12.2.1"
+          "Avalonia": "12.2.2",
+          "Avalonia.HarfBuzz": "12.2.2",
+          "Avalonia.Native": "12.2.2",
+          "Avalonia.Skia": "12.2.2",
+          "Avalonia.Win32": "12.2.2",
+          "Avalonia.X11": "12.2.2"
         },
         "compile": {
           "lib/net10.0/Avalonia.Desktop.dll": {
@@ -128,10 +128,10 @@
           }
         }
       },
-      "Avalonia.Fonts.Inter/12.2.1": {
+      "Avalonia.Fonts.Inter/12.2.2": {
         "type": "package",
         "dependencies": {
-          "Avalonia": "12.2.1"
+          "Avalonia": "12.2.2"
         },
         "compile": {
           "lib/net10.0/Avalonia.Fonts.Inter.dll": {
@@ -144,10 +144,10 @@
           }
         }
       },
-      "Avalonia.FreeDesktop/12.2.1": {
+      "Avalonia.FreeDesktop/12.2.2": {
         "type": "package",
         "dependencies": {
-          "Avalonia": "12.2.1",
+          "Avalonia": "12.2.2",
           "Tmds.DBus.Protocol": "0.94.1"
         },
         "compile": {
@@ -161,10 +161,10 @@
           }
         }
       },
-      "Avalonia.FreeDesktop.AtSpi/12.2.1": {
+      "Avalonia.FreeDesktop.AtSpi/12.2.2": {
         "type": "package",
         "dependencies": {
-          "Avalonia": "12.2.1"
+          "Avalonia": "12.2.2"
         },
         "compile": {
           "lib/net10.0/Avalonia.FreeDesktop.AtSpi.dll": {
@@ -177,10 +177,10 @@
           }
         }
       },
-      "Avalonia.HarfBuzz/12.2.1": {
+      "Avalonia.HarfBuzz/12.2.2": {
         "type": "package",
         "dependencies": {
-          "Avalonia": "12.2.1",
+          "Avalonia": "12.2.2",
           "HarfBuzzSharp": "8.3.1.3",
           "HarfBuzzSharp.NativeAssets.Linux": "8.3.1.3",
           "HarfBuzzSharp.NativeAssets.WebAssembly": "8.3.1.3"
@@ -196,10 +196,10 @@
           }
         }
       },
-      "Avalonia.Native/12.2.1": {
+      "Avalonia.Native/12.2.2": {
         "type": "package",
         "dependencies": {
-          "Avalonia": "12.2.1"
+          "Avalonia": "12.2.2"
         },
         "compile": {
           "lib/net10.0/Avalonia.Native.dll": {
@@ -218,7 +218,7 @@
           }
         }
       },
-      "Avalonia.Remote.Protocol/12.2.1": {
+      "Avalonia.Remote.Protocol/12.2.2": {
         "type": "package",
         "compile": {
           "lib/net10.0/Avalonia.Remote.Protocol.dll": {
@@ -231,10 +231,10 @@
           }
         }
       },
-      "Avalonia.Skia/12.2.1": {
+      "Avalonia.Skia/12.2.2": {
         "type": "package",
         "dependencies": {
-          "Avalonia": "12.2.1",
+          "Avalonia": "12.2.2",
           "SkiaSharp": "3.119.4",
           "SkiaSharp.NativeAssets.Linux": "3.119.4",
           "SkiaSharp.NativeAssets.WebAssembly": "3.119.4"
@@ -250,10 +250,10 @@
           }
         }
       },
-      "Avalonia.Themes.Fluent2/12.2.1": {
+      "Avalonia.Themes.Fluent2/12.2.2": {
         "type": "package",
         "dependencies": {
-          "Avalonia": "12.2.1"
+          "Avalonia": "12.2.2"
         },
         "compile": {
           "lib/net10.0/Avalonia.Themes.Fluent2.dll": {
@@ -266,10 +266,10 @@
           }
         }
       },
-      "Avalonia.Win32/12.2.1": {
+      "Avalonia.Win32/12.2.2": {
         "type": "package",
         "dependencies": {
-          "Avalonia": "12.2.1",
+          "Avalonia": "12.2.2",
           "Avalonia.Angle.Windows.Natives": "2.1.27548.20260419"
         },
         "compile": {
@@ -289,13 +289,13 @@
           }
         }
       },
-      "Avalonia.X11/12.2.1": {
+      "Avalonia.X11/12.2.2": {
         "type": "package",
         "dependencies": {
-          "Avalonia": "12.2.1",
-          "Avalonia.FreeDesktop": "12.2.1",
-          "Avalonia.FreeDesktop.AtSpi": "12.2.1",
-          "Avalonia.Skia": "12.2.1"
+          "Avalonia": "12.2.2",
+          "Avalonia.FreeDesktop": "12.2.2",
+          "Avalonia.FreeDesktop.AtSpi": "12.2.2",
+          "Avalonia.Skia": "12.2.2"
         },
         "compile": {
           "lib/net10.0/Avalonia.X11.dll": {
@@ -315,16 +315,17 @@
           "Microsoft.IO.RecyclableMemoryStream": "3.0.1"
         },
         "compile": {
-          "lib/net10.0/_._": {}
+          "lib/net10.0/AvaloniaUI.DiagnosticsSupport.Avalonia.dll": {}
         },
         "runtime": {
-          "lib/net10.0/_._": {}
+          "lib/net10.0/AvaloniaUI.DiagnosticsSupport.Avalonia.dll": {}
         },
         "build": {
-          "buildTransitive/_._": {}
+          "buildTransitive/AvaloniaUI.DiagnosticsSupport.props": {},
+          "buildTransitive/AvaloniaUI.DiagnosticsSupport.targets": {}
         },
         "buildMultiTargeting": {
-          "buildMultiTargeting/_._": {}
+          "buildMultiTargeting/AvaloniaUI.DiagnosticsSupport.props": {}
         }
       },
       "CommunityToolkit.Mvvm/8.4.2": {
@@ -490,12 +491,12 @@
       "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.0": {
         "type": "package",
         "compile": {
-          "lib/net8.0/_._": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
             "related": ".xml"
           }
         },
         "runtime": {
-          "lib/net8.0/_._": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
             "related": ".xml"
           }
         },
@@ -509,28 +510,28 @@
           "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.0"
         },
         "compile": {
-          "lib/net8.0/_._": {
+          "lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll": {
             "related": ".xml"
           }
         },
         "runtime": {
-          "lib/net8.0/_._": {
+          "lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll": {
             "related": ".xml"
           }
         },
         "build": {
-          "buildTransitive/net6.0/_._": {}
+          "buildTransitive/net6.0/Microsoft.Extensions.Logging.Abstractions.targets": {}
         }
       },
       "Microsoft.IO.RecyclableMemoryStream/3.0.1": {
         "type": "package",
         "compile": {
-          "lib/net6.0/_._": {
+          "lib/net6.0/Microsoft.IO.RecyclableMemoryStream.dll": {
             "related": ".xml"
           }
         },
         "runtime": {
-          "lib/net6.0/_._": {
+          "lib/net6.0/Microsoft.IO.RecyclableMemoryStream.dll": {
             "related": ".xml"
           }
         }
@@ -692,10 +693,10 @@
     }
   },
   "libraries": {
-    "Avalonia/12.2.1": {
-      "sha512": "3OeS94XuqNelXFQSQ4Sl/0P7QMdrTQtjINvoddPF8AEDCeNlN8M9Mu3q0KSPSc6xev51xv6g+HlrHfc3hp4ArA==",
+    "Avalonia/12.2.2": {
+      "sha512": "QQqkyzVA9f/jr01WP502B/2qIK77BVAGwW76Rzi2D4RgTO+0QOcN1udbmE2wCDxUg1yE1sko7xSQXBxqTyLd+A==",
       "type": "package",
-      "path": "avalonia/12.2.1",
+      "path": "avalonia/12.2.2",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -705,7 +706,7 @@
         "analyzers/dotnet/cs/Avalonia.Analyzers.CodeFixes.CSharp.dll",
         "analyzers/dotnet/cs/Avalonia.Analyzers.VisualBasic.dll",
         "analyzers/dotnet/cs/Avalonia.Generators.dll",
-        "avalonia.12.2.1.nupkg.sha512",
+        "avalonia.12.2.2.nupkg.sha512",
         "avalonia.nuspec",
         "build/Avalonia.Generators.props",
         "build/Avalonia.props",
@@ -856,15 +857,15 @@
         "tools/netstandard2.0/runtimeconfig.json"
       ]
     },
-    "Avalonia.Desktop/12.2.1": {
-      "sha512": "ztOvwx0aAfj26Wq40n0FRGfVW3ggegAs2eIddJwEp5j9jSj2BO1P3hVlFv0qMD299GERW9y34um+x9VvHPHfsg==",
+    "Avalonia.Desktop/12.2.2": {
+      "sha512": "0Zv6D3e2xFy/QDENdrvZjbEtTKhFwRyYKJBBLtoeMxrXuvBr/7S+QclIoIEQR2V7diGLfcZCQXpJ20tl3YLj4A==",
       "type": "package",
-      "path": "avalonia.desktop/12.2.1",
+      "path": "avalonia.desktop/12.2.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "_manifest/cyclonedx/bom.cdx.json",
-        "avalonia.desktop.12.2.1.nupkg.sha512",
+        "avalonia.desktop.12.2.2.nupkg.sha512",
         "avalonia.desktop.nuspec",
         "icon.png",
         "lib/net10.0/Avalonia.Desktop.dll",
@@ -873,15 +874,15 @@
         "lib/net8.0/Avalonia.Desktop.xml"
       ]
     },
-    "Avalonia.Fonts.Inter/12.2.1": {
-      "sha512": "hh4P6TUEKa649lk/RPqch4voIh5ierkvgnxY49+bTp5r3s5Ks/JCLu+9Sl9R9a0ohxz4xeViQiX0X7XzYMpYtQ==",
+    "Avalonia.Fonts.Inter/12.2.2": {
+      "sha512": "6soWy1h8qtxmfeB1PsSB1UPcQdCbTXCWOZlHGb3brSk+ePC6SzG9ROX7BLc4v2AqYAUw+IMnc8E2OXp1/AnW+Q==",
       "type": "package",
-      "path": "avalonia.fonts.inter/12.2.1",
+      "path": "avalonia.fonts.inter/12.2.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "_manifest/cyclonedx/bom.cdx.json",
-        "avalonia.fonts.inter.12.2.1.nupkg.sha512",
+        "avalonia.fonts.inter.12.2.2.nupkg.sha512",
         "avalonia.fonts.inter.nuspec",
         "icon.png",
         "lib/net10.0/Avalonia.Fonts.Inter.dll",
@@ -890,15 +891,15 @@
         "lib/net8.0/Avalonia.Fonts.Inter.xml"
       ]
     },
-    "Avalonia.FreeDesktop/12.2.1": {
-      "sha512": "mD7NMFjYELJxQpF4cg+guwfwr6DAJIvGZeguIZVo37Lh2DtAv2ySvxI6w9U3OP56NIgzMYou7ltCTA8Y7A8mrw==",
+    "Avalonia.FreeDesktop/12.2.2": {
+      "sha512": "my9DqQcSdSCGEcS9Eyen8XWfrr/QCoNmiJ5ik8I2EBHtipDFhDAD0CrOJqj5gf2VeH6hPi1zs5yDxJZX4eJdDw==",
       "type": "package",
-      "path": "avalonia.freedesktop/12.2.1",
+      "path": "avalonia.freedesktop/12.2.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "_manifest/cyclonedx/bom.cdx.json",
-        "avalonia.freedesktop.12.2.1.nupkg.sha512",
+        "avalonia.freedesktop.12.2.2.nupkg.sha512",
         "avalonia.freedesktop.nuspec",
         "icon.png",
         "lib/net10.0/Avalonia.FreeDesktop.dll",
@@ -907,15 +908,15 @@
         "lib/net8.0/Avalonia.FreeDesktop.xml"
       ]
     },
-    "Avalonia.FreeDesktop.AtSpi/12.2.1": {
-      "sha512": "voymEFbTDBY7C+Cob1YsRHMudT9qnRYeEWfOFM8LPjCWUoqXUhjM/cIcMs5pL4OyPhs9OQgCoE8vRfHggrXNUQ==",
+    "Avalonia.FreeDesktop.AtSpi/12.2.2": {
+      "sha512": "doDcfyIBqZdMK7JXaTV9GROykRbSSgi4x07A/cn+4I9qFHOXjWdQZyxdZ8G6uy3Kc81pnIizIljCptOd0uYrzA==",
       "type": "package",
-      "path": "avalonia.freedesktop.atspi/12.2.1",
+      "path": "avalonia.freedesktop.atspi/12.2.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "_manifest/cyclonedx/bom.cdx.json",
-        "avalonia.freedesktop.atspi.12.2.1.nupkg.sha512",
+        "avalonia.freedesktop.atspi.12.2.2.nupkg.sha512",
         "avalonia.freedesktop.atspi.nuspec",
         "icon.png",
         "lib/net10.0/Avalonia.FreeDesktop.AtSpi.dll",
@@ -924,15 +925,15 @@
         "lib/net8.0/Avalonia.FreeDesktop.AtSpi.xml"
       ]
     },
-    "Avalonia.HarfBuzz/12.2.1": {
-      "sha512": "jcM+jd/Qi2Iz1dpCKbc8nLvN081UUIyORsU5TBxcURroRV2g9EWgUeJ95iPZJ8HHXuZPNuNxnD+hixGQTmFcLw==",
+    "Avalonia.HarfBuzz/12.2.2": {
+      "sha512": "sjAKlDSR7ja5KSTqqP82H5Uiio8CrH5Is0mThRZgsnvCj0B1pz0qNu7NHuDLK5L1to5KPhmzJoTKARZE44EfLQ==",
       "type": "package",
-      "path": "avalonia.harfbuzz/12.2.1",
+      "path": "avalonia.harfbuzz/12.2.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "_manifest/cyclonedx/bom.cdx.json",
-        "avalonia.harfbuzz.12.2.1.nupkg.sha512",
+        "avalonia.harfbuzz.12.2.2.nupkg.sha512",
         "avalonia.harfbuzz.nuspec",
         "icon.png",
         "lib/net10.0/Avalonia.HarfBuzz.dll",
@@ -941,15 +942,15 @@
         "lib/net8.0/Avalonia.HarfBuzz.xml"
       ]
     },
-    "Avalonia.Native/12.2.1": {
-      "sha512": "+jL6LbU3OY0LzFpn74FAxGjF4bWn4xnMHHVSzGGUs5tEq5MVBA2Cg3tvlfVFm1gqo21cvK88gnMHgWTKyvcMQw==",
+    "Avalonia.Native/12.2.2": {
+      "sha512": "IlhQHJfcuzU/kMPInk0HCOcFjgbkKKXuktbE1PZzTSswhb3vQi+CUU4LUhi7ZI4wMIqaPILIznG8zL9/IDD6zQ==",
       "type": "package",
-      "path": "avalonia.native/12.2.1",
+      "path": "avalonia.native/12.2.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "_manifest/cyclonedx/bom.cdx.json",
-        "avalonia.native.12.2.1.nupkg.sha512",
+        "avalonia.native.12.2.2.nupkg.sha512",
         "avalonia.native.nuspec",
         "icon.png",
         "lib/net10.0/Avalonia.Native.dll",
@@ -959,15 +960,15 @@
         "runtimes/osx/native/libAvaloniaNative.dylib"
       ]
     },
-    "Avalonia.Remote.Protocol/12.2.1": {
-      "sha512": "WhPe2SUMWr04Pn8DSalcrPbU7dUDEckoTA5tzrylL9rzj0Dn+gpVyD5t5jUqpcwn1f4mRtwlHzx1S1sg9+gTjQ==",
+    "Avalonia.Remote.Protocol/12.2.2": {
+      "sha512": "B9GkI3TUEINRPs+zUWSZP9Qw2U9GWRb4KYNgcvy/V5s4yuPUDRfWGFwc/eq72oYAAaWjOGO0LgXYZE7zoEyvgw==",
       "type": "package",
-      "path": "avalonia.remote.protocol/12.2.1",
+      "path": "avalonia.remote.protocol/12.2.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "_manifest/cyclonedx/bom.cdx.json",
-        "avalonia.remote.protocol.12.2.1.nupkg.sha512",
+        "avalonia.remote.protocol.12.2.2.nupkg.sha512",
         "avalonia.remote.protocol.nuspec",
         "icon.png",
         "lib/net10.0/Avalonia.Remote.Protocol.dll",
@@ -978,15 +979,15 @@
         "lib/netstandard2.0/Avalonia.Remote.Protocol.xml"
       ]
     },
-    "Avalonia.Skia/12.2.1": {
-      "sha512": "Nc7Ur/r4ILIT1/r4lRcV6kxDxBuv+sByM1Q1JK7buEZYk6C+9QaBPNjGXMvmX1ENgucfWU67F1ab/AYiE78JaA==",
+    "Avalonia.Skia/12.2.2": {
+      "sha512": "6WOPZDozQJRd+HL+fKrFUMartftxMfx+1ArS0V3V+Hfc2XdKNS9lImk7VY4OoahJQUdANpW/3/gkaUg5ZCJE4g==",
       "type": "package",
-      "path": "avalonia.skia/12.2.1",
+      "path": "avalonia.skia/12.2.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "_manifest/cyclonedx/bom.cdx.json",
-        "avalonia.skia.12.2.1.nupkg.sha512",
+        "avalonia.skia.12.2.2.nupkg.sha512",
         "avalonia.skia.nuspec",
         "icon.png",
         "lib/net10.0/Avalonia.Skia.dll",
@@ -995,15 +996,15 @@
         "lib/net8.0/Avalonia.Skia.xml"
       ]
     },
-    "Avalonia.Themes.Fluent2/12.2.1": {
-      "sha512": "4FnjKQLveyuil82pce0R91dcK7or9cyGgVD7SYED4ymEppFsL6nhxUg+Nhp6UifZEdeTzGpTZ3/BKwI+mF9vcQ==",
+    "Avalonia.Themes.Fluent2/12.2.2": {
+      "sha512": "kRvF3EOMAvfIBysOwWBXo/W3y8Fn9NSPJIZsrWDH71YYekGlEeaIA+4d3iiXfh0Tdwvzxya5V9Lx5pKyCs3++g==",
       "type": "package",
-      "path": "avalonia.themes.fluent2/12.2.1",
+      "path": "avalonia.themes.fluent2/12.2.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "_manifest/cyclonedx/bom.cdx.json",
-        "avalonia.themes.fluent2.12.2.1.nupkg.sha512",
+        "avalonia.themes.fluent2.12.2.2.nupkg.sha512",
         "avalonia.themes.fluent2.nuspec",
         "icon.png",
         "lib/net10.0/Avalonia.Themes.Fluent2.dll",
@@ -1012,15 +1013,15 @@
         "lib/net8.0/Avalonia.Themes.Fluent2.xml"
       ]
     },
-    "Avalonia.Win32/12.2.1": {
-      "sha512": "71/9Vf1zlgWgY75z4z51MdzuHLa20HzX0Zs9F4dPW4KqZiPaXTidXdg+ElRavl1tBLB+C7M9LK731mlrZIdkPQ==",
+    "Avalonia.Win32/12.2.2": {
+      "sha512": "Hw5xSljFSFpvMM9eS4KDb5SyYIfUVhsHX4acsx0S1pyOZq+53Vvr2Mu3F0OPzoKsR22KVtK/vcKYjefuh6OO6A==",
       "type": "package",
-      "path": "avalonia.win32/12.2.1",
+      "path": "avalonia.win32/12.2.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "_manifest/cyclonedx/bom.cdx.json",
-        "avalonia.win32.12.2.1.nupkg.sha512",
+        "avalonia.win32.12.2.2.nupkg.sha512",
         "avalonia.win32.nuspec",
         "icon.png",
         "lib/net10.0/Avalonia.Win32.Automation.dll",
@@ -1033,15 +1034,15 @@
         "lib/net8.0/Avalonia.Win32.xml"
       ]
     },
-    "Avalonia.X11/12.2.1": {
-      "sha512": "jLHi/mWTwg4HrH9FZoGIyYZJZbwGjBMM2n4yWxxliMApS3P72Rw7N7a+fmgx8mNmydGW+8MffTn1WVtfP7M6KQ==",
+    "Avalonia.X11/12.2.2": {
+      "sha512": "GgONmCSD+gVj3WwCatYf0hPc/kue6AHoDpbZ2mR8z8BAwlXuhSaAsEOfRrffb3zRs/jy3ubJO9zWypSwwG9CQw==",
       "type": "package",
-      "path": "avalonia.x11/12.2.1",
+      "path": "avalonia.x11/12.2.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "_manifest/cyclonedx/bom.cdx.json",
-        "avalonia.x11.12.2.1.nupkg.sha512",
+        "avalonia.x11.12.2.2.nupkg.sha512",
         "avalonia.x11.nuspec",
         "icon.png",
         "lib/net10.0/Avalonia.X11.dll",
@@ -1661,10 +1662,10 @@
   },
   "projectFileDependencyGroups": {
     "net10.0": [
-      "Avalonia >= 12.2.1",
-      "Avalonia.Desktop >= 12.2.1",
-      "Avalonia.Fonts.Inter >= 12.2.1",
-      "Avalonia.Themes.Fluent2 >= 12.2.1",
+      "Avalonia >= 12.2.2",
+      "Avalonia.Desktop >= 12.2.2",
+      "Avalonia.Fonts.Inter >= 12.2.2",
+      "Avalonia.Themes.Fluent2 >= 12.2.2",
       "AvaloniaUI.DiagnosticsSupport >= 2.2.3",
       "CommunityToolkit.Mvvm >= 8.4.2"
     ]
@@ -1716,23 +1717,21 @@
         "dependencies": {
           "Avalonia": {
             "target": "Package",
-            "version": "[12.2.1, )"
+            "version": "[12.2.2, )"
           },
           "Avalonia.Desktop": {
             "target": "Package",
-            "version": "[12.2.1, )"
+            "version": "[12.2.2, )"
           },
           "Avalonia.Fonts.Inter": {
             "target": "Package",
-            "version": "[12.2.1, )"
+            "version": "[12.2.2, )"
           },
           "Avalonia.Themes.Fluent2": {
             "target": "Package",
-            "version": "[12.2.1, )"
+            "version": "[12.2.2, )"
           },
           "AvaloniaUI.DiagnosticsSupport": {
-            "include": "None",
-            "suppressParent": "All",
             "target": "Package",
             "version": "[2.2.3, )"
           },

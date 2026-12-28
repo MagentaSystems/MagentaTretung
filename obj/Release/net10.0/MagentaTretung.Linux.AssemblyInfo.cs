@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MagentaTretung.Linux")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b1a7e1438f8a9cdec7cf066dc2684bf093456e03")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0b485013691c4a5396ba9a8a5d0cf0d78c770343")]
 [assembly: System.Reflection.AssemblyProductAttribute("MagentaTretung.Linux")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MagentaTretung.Linux")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
